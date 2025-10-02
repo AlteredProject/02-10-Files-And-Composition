@@ -51,10 +51,6 @@ public class Main {
     }
 
     public static boolean isNormal(Building building) {
-        if (building.getNumberOfFloors() <= building.getRooms().size()) {
-            return true;
-        } else {
-            return false;
-        }
+        return building.getNumberOfFloors() <= building.getRooms().size();
     }
 }
